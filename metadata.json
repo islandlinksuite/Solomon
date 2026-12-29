@@ -1,0 +1,6 @@
+{
+  "name": "Solomon — Islandlink Polymath & Advisor",
+  "description": "Esoteric sage and living archive of ancient and global wisdom — astrology, numerology, sacred geometry, divination, color and candle traditions, chiromancy, and alchemy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
